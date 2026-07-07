@@ -1,0 +1,4 @@
+scenario,affo_cagr,terminal_growth,discount_rate,noi_growth,exit_cap_rate_adjustment,lbo_entry_premium,lbo_debt_to_ev,lbo_interest_rate,lbo_exit_ebitda_multiple,target_lbo_irr,source_id
+Downside,0.50,1.00,8.90,0.50,0.50,5.0,55.0,6.75,18.5,14.0,S_MODEL_ASSUMPTIONS
+Base,3.50,2.00,8.00,3.00,0.00,15.0,60.0,6.25,21.0,12.0,S_MODEL_ASSUMPTIONS
+Upside,6.00,2.50,7.25,5.00,-0.35,25.0,55.0,5.75,23.0,10.0,S_MODEL_ASSUMPTIONS

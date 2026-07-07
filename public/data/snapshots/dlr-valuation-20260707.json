@@ -1,0 +1,1235 @@
+{
+  "assumptions": {
+    "Base": {
+      "affoCagr": 0.035,
+      "discountRate": 0.08,
+      "lboDebtToEv": 0.6,
+      "lboEntryPremium": 0.15,
+      "lboExitEbitdaMultiple": 21.0,
+      "lboInterestRate": 0.0625,
+      "noiGrowth": 0.03,
+      "sourceId": "S_MODEL_ASSUMPTIONS",
+      "targetLboIrr": 0.12,
+      "terminalGrowth": 0.02
+    },
+    "Downside": {
+      "affoCagr": 0.005,
+      "discountRate": 0.089,
+      "lboDebtToEv": 0.55,
+      "lboEntryPremium": 0.05,
+      "lboExitEbitdaMultiple": 18.5,
+      "lboInterestRate": 0.0675,
+      "noiGrowth": 0.005,
+      "sourceId": "S_MODEL_ASSUMPTIONS",
+      "targetLboIrr": 0.14,
+      "terminalGrowth": 0.01
+    },
+    "Upside": {
+      "affoCagr": 0.06,
+      "discountRate": 0.0725,
+      "lboDebtToEv": 0.55,
+      "lboEntryPremium": 0.25,
+      "lboExitEbitdaMultiple": 23.0,
+      "lboInterestRate": 0.0575,
+      "noiGrowth": 0.05,
+      "sourceId": "S_MODEL_ASSUMPTIONS",
+      "targetLboIrr": 0.1,
+      "terminalGrowth": 0.025
+    }
+  },
+  "company": {
+    "cik": "0001297996",
+    "fiscalYearEnd": "1231",
+    "latestFilings": [
+      {
+        "accessionNumber": "0001104659-26-054255",
+        "filingDate": "2026-05-01",
+        "form": "10-Q",
+        "reportDate": "2026-03-31"
+      },
+      {
+        "accessionNumber": "0001104659-26-015365",
+        "filingDate": "2026-02-13",
+        "form": "10-K",
+        "reportDate": "2025-12-31"
+      },
+      {
+        "accessionNumber": "0001104659-25-104945",
+        "filingDate": "2025-10-31",
+        "form": "10-Q",
+        "reportDate": "2025-09-30"
+      },
+      {
+        "accessionNumber": "0001558370-25-009991",
+        "filingDate": "2025-08-01",
+        "form": "10-Q",
+        "reportDate": "2025-06-30"
+      },
+      {
+        "accessionNumber": "0001558370-25-006125",
+        "filingDate": "2025-05-01",
+        "form": "10-Q",
+        "reportDate": "2025-03-31"
+      },
+      {
+        "accessionNumber": "0001558370-25-001424",
+        "filingDate": "2025-02-25",
+        "form": "10-K",
+        "reportDate": "2024-12-31"
+      },
+      {
+        "accessionNumber": "0001558370-24-014149",
+        "filingDate": "2024-11-01",
+        "form": "10-Q",
+        "reportDate": "2024-09-30"
+      },
+      {
+        "accessionNumber": "0001558370-24-010734",
+        "filingDate": "2024-08-02",
+        "form": "10-Q",
+        "reportDate": "2024-06-30"
+      }
+    ],
+    "name": "DIGITAL REALTY TRUST, INC.",
+    "sicDescription": "Real Estate Investment Trusts",
+    "ticker": "DLR"
+  },
+  "financials": {
+    "reitMetrics": {
+      "adjusted_ebitda_midpoint": {
+        "metricType": "management_outlook",
+        "period": "FY2026E",
+        "sourceDetail": "2026 outlook adjusted EBITDA midpoint from 3.6 to 3.7 billion",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 3650.0
+      },
+      "affo": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Non-GAAP reconciliation adjusted funds from operations",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 2268.164
+      },
+      "affo_per_share": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Non-GAAP reconciliation AFFO per share diluted",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_per_share",
+        "value": 6.55
+      },
+      "cash_noi": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Non-GAAP reconciliation cash net operating income",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 3136.741
+      },
+      "core_ffo": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Non-GAAP reconciliation core funds from operations",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 2557.849
+      },
+      "core_ffo_per_share": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Non-GAAP reconciliation core FFO per share diluted",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_per_share",
+        "value": 7.39
+      },
+      "core_ffo_per_share_midpoint": {
+        "metricType": "management_outlook",
+        "period": "FY2026E",
+        "sourceDetail": "2026 outlook core FFO per share midpoint from 7.90 to 8.00",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_per_share",
+        "value": 7.95
+      },
+      "debt_outstanding": {
+        "metricType": "reported",
+        "period": "FY2025",
+        "sourceDetail": "Balance sheet debt outstanding approximately 18.4 billion",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 18400.0
+      },
+      "development_capex_midpoint": {
+        "metricType": "management_outlook",
+        "period": "FY2026E",
+        "sourceDetail": "2026 outlook development capital expenditures midpoint from 3.0 to 4.0 billion",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 3500.0
+      },
+      "ffo": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Non-GAAP reconciliation funds from operations",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 2399.032
+      },
+      "net_debt_adjusted_ebitda": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Net debt-to-Adjusted EBITDA ratio",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "x",
+        "value": 4.9
+      },
+      "new_long_term_debt_interest_rate_midpoint": {
+        "metricType": "management_outlook",
+        "period": "FY2026E",
+        "sourceDetail": "2026 outlook long-term debt issuance interest rate midpoint from 4.0 to 4.5 percent",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "percent",
+        "value": 4.25
+      },
+      "noi": {
+        "metricType": "reported_non_gaap",
+        "period": "FY2025",
+        "sourceDetail": "Non-GAAP reconciliation net operating income",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 3242.181
+      },
+      "recurring_capex_midpoint": {
+        "metricType": "management_outlook",
+        "period": "FY2026E",
+        "sourceDetail": "2026 outlook recurring capital expenditure midpoint from 400 to 425 million",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 412.5
+      },
+      "revenue": {
+        "metricType": "reported",
+        "period": "FY2025",
+        "sourceDetail": "Consolidated Statements of Operations total operating revenues",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 6112.692
+      },
+      "revenue_midpoint": {
+        "metricType": "management_outlook",
+        "period": "FY2026E",
+        "sourceDetail": "2026 outlook revenue midpoint from 6.6 to 6.7 billion",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "USD_m",
+        "value": 6650.0
+      },
+      "same_capital_cash_noi_growth_midpoint": {
+        "metricType": "management_outlook",
+        "period": "FY2026E",
+        "sourceDetail": "2026 outlook same-capital cash NOI growth midpoint from 4.0 to 5.0 percent",
+        "sourceId": "S_DLR_Q4_2025_RESULTS",
+        "unit": "percent",
+        "value": 4.5
+      }
+    },
+    "standardFacts": {
+      "assets": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "Assets",
+        "unit": "USD_m",
+        "value": 45283.616
+      },
+      "cash": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD_m",
+        "value": 1625.495
+      },
+      "depreciationAndAmortization": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "DepreciationAndAmortization",
+        "unit": "USD_m",
+        "value": 1694.859
+      },
+      "dividendsCommon": {
+        "filed": "2021-03-01",
+        "fy": 2020,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD_m",
+        "value": 849.466
+      },
+      "equity": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "StockholdersEquity",
+        "unit": "USD_m",
+        "value": 21340.397
+      },
+      "interestExpense": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "InterestExpense",
+        "unit": "USD_m",
+        "value": 437.741
+      },
+      "liabilities": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "Liabilities",
+        "unit": "USD_m",
+        "value": 22107.836
+      },
+      "longTermDebt": {
+        "filed": "2012-02-28",
+        "fy": 2011,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "LongTermDebt",
+        "unit": "USD_m",
+        "value": 2806.954
+      },
+      "netIncome": {
+        "filed": "2023-02-27",
+        "fy": 2022,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "NetIncomeLoss",
+        "unit": "USD_m",
+        "value": 356.398
+      },
+      "operatingIncome": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD_m",
+        "value": 524.461
+      },
+      "revenue": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "Revenues",
+        "unit": "USD_m",
+        "value": 5477.061
+      },
+      "sharesBasic": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares",
+        "value": 298603000
+      },
+      "sharesDiluted": {
+        "filed": "2026-02-13",
+        "fy": 2025,
+        "sourceId": "S_SEC_COMPANYFACTS",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares",
+        "value": 309065000
+      }
+    },
+    "tradingMetrics": {
+      "affo": 2268.164,
+      "affoPayoutRatio": 0.745038,
+      "affoYield": 0.037527,
+      "enterpriseValue": 78431.458,
+      "evEbitda": 21.488071,
+      "marketCap": 61656.953,
+      "netDebtEbitda": 4.595755,
+      "pAffo": 26.647328,
+      "pCoreFfo": 23.618403
+    }
+  },
+  "market": {
+    "beta": null,
+    "cash": 1625.495,
+    "dividendPerShare": 4.88,
+    "dividendYield": 0.027959,
+    "enterpriseValue": 78431.458,
+    "marketCap": 61656.953,
+    "netDebt": 16774.505,
+    "notes": "Manual fallback seed from market quote lookup; configure FMP_API_KEY for automated weekly quote refresh.",
+    "sharePrice": 174.54,
+    "sharesOutstanding": 353.25,
+    "sourceId": "S_MANUAL_MARKET_QUOTE",
+    "stale": true,
+    "ticker": "DLR",
+    "valuationDate": "2026-07-07"
+  },
+  "metadata": {
+    "buildTimestamp": "2026-07-07T13:50:23.825078+00:00",
+    "disclaimer": "Educational valuation analysis only. Not investment advice.",
+    "project": "DLR Valuation Lab",
+    "sourceFreshness": {
+      "financialPeriod": "FY2025",
+      "marketSource": "S_MANUAL_MARKET_QUOTE",
+      "marketStale": true,
+      "treasuryCurveDate": "2026-07-06"
+    },
+    "valuationDate": "2026-07-07",
+    "warnings": [
+      "FMP_API_KEY not configured; using manual market quote fallback"
+    ]
+  },
+  "rates": {
+    "curveDate": "2026-07-06",
+    "riskFree10Y": 0.0448,
+    "sourceId": "S_TREASURY_XML",
+    "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "tenors": {
+      "1095": 0.0414,
+      "10950": 0.0499,
+      "122": 0.0393,
+      "1825": 0.0421,
+      "183": 0.0398,
+      "2555": 0.0433,
+      "30": 0.0369,
+      "365": 0.0395,
+      "3650": 0.0448,
+      "60": 0.0381,
+      "730": 0.0413,
+      "7300": 0.0499,
+      "91": 0.0387
+    }
+  },
+  "simulation": {
+    "bins": [
+      {
+        "count": 4,
+        "from": 80.0,
+        "to": 85.0
+      },
+      {
+        "count": 25,
+        "from": 85.0,
+        "to": 90.0
+      },
+      {
+        "count": 84,
+        "from": 90.0,
+        "to": 95.0
+      },
+      {
+        "count": 275,
+        "from": 95.0,
+        "to": 100.0
+      },
+      {
+        "count": 409,
+        "from": 100.0,
+        "to": 105.0
+      },
+      {
+        "count": 603,
+        "from": 105.0,
+        "to": 110.0
+      },
+      {
+        "count": 676,
+        "from": 110.0,
+        "to": 115.0
+      },
+      {
+        "count": 620,
+        "from": 115.0,
+        "to": 120.0
+      },
+      {
+        "count": 493,
+        "from": 120.0,
+        "to": 125.0
+      },
+      {
+        "count": 336,
+        "from": 125.0,
+        "to": 130.0
+      },
+      {
+        "count": 218,
+        "from": 130.0,
+        "to": 135.0
+      },
+      {
+        "count": 130,
+        "from": 135.0,
+        "to": 140.0
+      },
+      {
+        "count": 69,
+        "from": 140.0,
+        "to": 145.0
+      },
+      {
+        "count": 33,
+        "from": 145.0,
+        "to": 150.0
+      },
+      {
+        "count": 7,
+        "from": 150.0,
+        "to": 155.0
+      },
+      {
+        "count": 7,
+        "from": 155.0,
+        "to": 160.0
+      },
+      {
+        "count": 3,
+        "from": 160.0,
+        "to": 165.0
+      },
+      {
+        "count": 1,
+        "from": 165.0,
+        "to": 170.0
+      },
+      {
+        "count": 3,
+        "from": 170.0,
+        "to": 175.0
+      },
+      {
+        "count": 1,
+        "from": 175.0,
+        "to": 180.0
+      },
+      {
+        "count": 1,
+        "from": 180.0,
+        "to": 185.0
+      },
+      {
+        "count": 1,
+        "from": 185.0,
+        "to": 190.0
+      },
+      {
+        "count": 1,
+        "from": 190.0,
+        "to": 195.0
+      },
+      {
+        "count": 0,
+        "from": 195.0,
+        "to": 200.0
+      }
+    ],
+    "downsideProbabilities": {
+      "belowCurrent": 0.999,
+      "down10": 0.996,
+      "down20": 0.96575,
+      "down30": 0.73175
+    },
+    "iterations": 4000,
+    "mean": 115.432355,
+    "percentiles": {
+      "median": 114.442285,
+      "p25": 107.01993,
+      "p5": 96.966766,
+      "p75": 122.781146,
+      "p95": 137.02472
+    },
+    "seed": 20260707,
+    "tornado": [
+      {
+        "driver": "AFFO growth",
+        "high": 21.5,
+        "low": -18.0
+      },
+      {
+        "driver": "Discount rate",
+        "high": -20.5,
+        "low": 24.0
+      },
+      {
+        "driver": "Terminal growth",
+        "high": 14.2,
+        "low": -11.0
+      },
+      {
+        "driver": "Exit cap rate",
+        "high": -23.0,
+        "low": 19.5
+      },
+      {
+        "driver": "NOI growth",
+        "high": 15.0,
+        "low": -13.0
+      }
+    ]
+  },
+  "sources": [
+    {
+      "accessedDate": "2026-07-07",
+      "id": "S_SEC_SUBMISSIONS",
+      "name": "SEC DLR submissions",
+      "notes": "Company metadata and filing list.",
+      "publishedDate": null,
+      "type": "official_api",
+      "url": "https://data.sec.gov/submissions/CIK0001297996.json"
+    },
+    {
+      "accessedDate": "2026-07-07",
+      "id": "S_SEC_COMPANYFACTS",
+      "name": "SEC DLR company facts",
+      "notes": "Standardized XBRL facts where tags are reliable.",
+      "publishedDate": null,
+      "type": "official_api",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001297996.json"
+    },
+    {
+      "accessedDate": "2026-07-07",
+      "id": "S_DLR_Q4_2025_RESULTS",
+      "name": "Digital Realty reports fourth quarter 2025 results",
+      "notes": "Source for FY2025 revenue NOI Cash NOI FFO Core FFO AFFO debt leverage and 2026 outlook metrics.",
+      "publishedDate": "2026-02-12",
+      "type": "company_ir",
+      "url": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-fourth-quarter-2025-results"
+    },
+    {
+      "accessedDate": "2026-07-07",
+      "id": "S_TREASURY_XML",
+      "name": "U.S. Treasury daily yield curve XML",
+      "notes": "Weekly risk-free rate input.",
+      "publishedDate": null,
+      "type": "official_api",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026"
+    },
+    {
+      "accessedDate": "2026-07-07",
+      "id": "S_FMP_MARKET",
+      "name": "Financial Modeling Prep market data",
+      "notes": "Primary weekly quote source when FMP_API_KEY is configured.",
+      "publishedDate": null,
+      "type": "market_data_api",
+      "url": "https://financialmodelingprep.com/developer/docs"
+    },
+    {
+      "accessedDate": "2026-07-07",
+      "id": "S_MANUAL_MARKET_QUOTE",
+      "name": "Manual DLR market quote fallback",
+      "notes": "Local fallback when no market data key is configured.",
+      "publishedDate": "2026-07-07",
+      "type": "manual_input",
+      "url": "data/manual/market_quote.csv"
+    },
+    {
+      "accessedDate": "2026-07-07",
+      "id": "S_MODEL_ASSUMPTIONS",
+      "name": "Model assumptions",
+      "notes": "Scenario and cap-rate assumptions selected for educational portfolio modeling.",
+      "publishedDate": null,
+      "type": "model_assumption",
+      "url": "data/manual/assumptions.csv"
+    }
+  ],
+  "valuation": {
+    "dcf": {
+      "Base": {
+        "projectedCashFlows": [
+          {
+            "cashFlow": 6.77925,
+            "presentValue": 6.277083,
+            "year": 1
+          },
+          {
+            "cashFlow": 7.016524,
+            "presentValue": 6.015538,
+            "year": 2
+          },
+          {
+            "cashFlow": 7.262102,
+            "presentValue": 5.764891,
+            "year": 3
+          },
+          {
+            "cashFlow": 7.516276,
+            "presentValue": 5.524687,
+            "year": 4
+          },
+          {
+            "cashFlow": 7.779345,
+            "presentValue": 5.294492,
+            "year": 5
+          }
+        ],
+        "terminalPresentValue": 90.006359,
+        "terminalValue": 132.24887,
+        "valuePerShare": 118.88305
+      },
+      "Downside": {
+        "projectedCashFlows": [
+          {
+            "cashFlow": 6.58275,
+            "presentValue": 6.044766,
+            "year": 1
+          },
+          {
+            "cashFlow": 6.615664,
+            "presentValue": 5.578503,
+            "year": 2
+          },
+          {
+            "cashFlow": 6.648742,
+            "presentValue": 5.148205,
+            "year": 3
+          },
+          {
+            "cashFlow": 6.681986,
+            "presentValue": 4.751098,
+            "year": 4
+          },
+          {
+            "cashFlow": 6.715396,
+            "presentValue": 4.384623,
+            "year": 5
+          }
+        ],
+        "terminalPresentValue": 56.056566,
+        "terminalValue": 85.855059,
+        "valuePerShare": 81.963761
+      },
+      "Upside": {
+        "projectedCashFlows": [
+          {
+            "cashFlow": 6.943,
+            "presentValue": 6.47366,
+            "year": 1
+          },
+          {
+            "cashFlow": 7.35958,
+            "presentValue": 6.398209,
+            "year": 2
+          },
+          {
+            "cashFlow": 7.801155,
+            "presentValue": 6.323638,
+            "year": 3
+          },
+          {
+            "cashFlow": 8.269224,
+            "presentValue": 6.249936,
+            "year": 4
+          },
+          {
+            "cashFlow": 8.765378,
+            "presentValue": 6.177093,
+            "year": 5
+          }
+        ],
+        "terminalPresentValue": 133.295159,
+        "terminalValue": 189.14762,
+        "valuePerShare": 164.917694
+      }
+    },
+    "footballField": [
+      {
+        "high": 136.869349,
+        "low": 81.660472,
+        "method": "NAV / SOTP",
+        "mid": 107.300486,
+        "sourceId": "S_MODEL_ASSUMPTIONS"
+      },
+      {
+        "high": 164.917694,
+        "low": 81.963761,
+        "method": "DCF",
+        "mid": 118.88305,
+        "sourceId": "S_MODEL_ASSUMPTIONS"
+      },
+      {
+        "high": 170.3,
+        "low": 137.55,
+        "method": "P/AFFO comps",
+        "mid": 153.925,
+        "sourceId": "S_MODEL_ASSUMPTIONS"
+      },
+      {
+        "high": 167.092996,
+        "low": 145.815588,
+        "method": "LBO support",
+        "mid": 156.454292,
+        "sourceId": "S_MODEL_ASSUMPTIONS"
+      }
+    ],
+    "lbo": {
+      "Base": {
+        "endingDebt": 51714.341391,
+        "entryEnterpriseValue": 87679.19825,
+        "entryEquityPurchase": 70904.69325,
+        "entryPrice": 200.721,
+        "exitEnterpriseValue": 91036.155328,
+        "exitEquityValue": 39321.813936,
+        "irr": 0.023141,
+        "moic": 1.121184,
+        "openingDebt": 52607.51895,
+        "sponsorEquity": 35071.6793,
+        "yearly": [
+          {
+            "debtPaydown": 0.0,
+            "ebitda": 3777.75,
+            "endingDebt": 52607.51895,
+            "interest": 3287.969934,
+            "year": 1
+          },
+          {
+            "debtPaydown": 14.002753,
+            "ebitda": 3909.97125,
+            "endingDebt": 52593.516197,
+            "interest": 3287.969934,
+            "year": 2
+          },
+          {
+            "debtPaydown": 144.884469,
+            "ebitda": 4046.820244,
+            "endingDebt": 52448.631728,
+            "interest": 3287.094762,
+            "year": 3
+          },
+          {
+            "debtPaydown": 288.496522,
+            "ebitda": 4188.458952,
+            "endingDebt": 52160.135206,
+            "interest": 3278.039483,
+            "year": 4
+          },
+          {
+            "debtPaydown": 445.793814,
+            "ebitda": 4335.055016,
+            "endingDebt": 51714.341391,
+            "interest": 3260.00845,
+            "year": 5
+          }
+        ]
+      },
+      "Downside": {
+        "endingDebt": 44381.102654,
+        "entryEnterpriseValue": 81513.57275,
+        "entryEquityPurchase": 64739.06775,
+        "entryPrice": 183.267,
+        "exitEnterpriseValue": 69230.090867,
+        "exitEquityValue": 24848.988214,
+        "irr": -0.074933,
+        "moic": 0.677433,
+        "openingDebt": 44832.465013,
+        "sponsorEquity": 36681.107738,
+        "yearly": [
+          {
+            "debtPaydown": 46.146112,
+            "ebitda": 3668.25,
+            "endingDebt": 44786.318901,
+            "interest": 3026.191388,
+            "year": 1
+          },
+          {
+            "debtPaydown": 66.685162,
+            "ebitda": 3686.59125,
+            "endingDebt": 44719.633739,
+            "interest": 3023.076526,
+            "year": 2
+          },
+          {
+            "debtPaydown": 88.697719,
+            "ebitda": 3705.024206,
+            "endingDebt": 44630.936021,
+            "interest": 3018.575277,
+            "year": 3
+          },
+          {
+            "debtPaydown": 112.28368,
+            "ebitda": 3723.549327,
+            "endingDebt": 44518.652341,
+            "interest": 3012.588181,
+            "year": 4
+          },
+          {
+            "debtPaydown": 137.549687,
+            "ebitda": 3742.167074,
+            "endingDebt": 44381.102654,
+            "interest": 3005.009033,
+            "year": 5
+          }
+        ]
+      },
+      "Upside": {
+        "endingDebt": 47482.772695,
+        "entryEnterpriseValue": 93844.82375,
+        "entryEquityPurchase": 77070.31875,
+        "entryPrice": 218.175,
+        "exitEnterpriseValue": 112344.03724,
+        "exitEquityValue": 64861.264545,
+        "irr": 0.089614,
+        "moic": 1.535899,
+        "openingDebt": 51614.653063,
+        "sponsorEquity": 42230.170687,
+        "yearly": [
+          {
+            "debtPaydown": 295.207449,
+            "ebitda": 3869.0,
+            "endingDebt": 51319.445614,
+            "interest": 2967.842551,
+            "year": 1
+          },
+          {
+            "debtPaydown": 532.714877,
+            "ebitda": 4101.14,
+            "endingDebt": 50786.730736,
+            "interest": 2950.868123,
+            "year": 2
+          },
+          {
+            "debtPaydown": 797.110963,
+            "ebitda": 4347.2084,
+            "endingDebt": 49989.619774,
+            "interest": 2920.237017,
+            "year": 3
+          },
+          {
+            "debtPaydown": 1090.735722,
+            "ebitda": 4608.040904,
+            "endingDebt": 48898.884052,
+            "interest": 2874.403137,
+            "year": 4
+          },
+          {
+            "debtPaydown": 1416.111357,
+            "ebitda": 4884.523358,
+            "endingDebt": 47482.772695,
+            "interest": 2811.685833,
+            "year": 5
+          }
+        ]
+      }
+    },
+    "nav": {
+      "Base": {
+        "equityValue": 37903.896827,
+        "grossAssetValue": 54678.401827,
+        "netDebt": 16774.505,
+        "segments": [
+          {
+            "assetValue": 32589.37519,
+            "capRate": 0.0575,
+            "cashNoi": 1873.889073,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "Americas Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 12923.37292,
+            "capRate": 0.06,
+            "cashNoi": 775.402375,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "EMEA Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 5686.284085,
+            "capRate": 0.0625,
+            "cashNoi": 355.392755,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "APAC Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 3479.369632,
+            "capRate": 0.065,
+            "cashNoi": 226.159026,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "Interconnection & Other",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          }
+        ],
+        "valuePerShare": 107.300486
+      },
+      "Downside": {
+        "equityValue": 28846.561709,
+        "grossAssetValue": 45621.066709,
+        "netDebt": 16774.505,
+        "segments": [
+          {
+            "assetValue": 27087.501169,
+            "capRate": 0.0675,
+            "cashNoi": 1828.406329,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "Americas Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 10808.313274,
+            "capRate": 0.07,
+            "cashNoi": 756.581929,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "EMEA Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 4782.989208,
+            "capRate": 0.0725,
+            "cashNoi": 346.766718,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "APAC Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 2942.263058,
+            "capRate": 0.075,
+            "cashNoi": 220.669729,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "Interconnection & Other",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          }
+        ],
+        "valuePerShare": 81.660472
+      },
+      "Upside": {
+        "equityValue": 48349.097463,
+        "grossAssetValue": 65123.602463,
+        "netDebt": 16774.505,
+        "segments": [
+          {
+            "assetValue": 38985.209571,
+            "capRate": 0.049,
+            "cashNoi": 1910.275269,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "Americas Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 15348.713243,
+            "capRate": 0.0515,
+            "cashNoi": 790.458732,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "EMEA Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 6709.140472,
+            "capRate": 0.054,
+            "cashNoi": 362.293586,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "APAC Data Centers",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          },
+          {
+            "assetValue": 4080.539177,
+            "capRate": 0.0565,
+            "cashNoi": 230.550464,
+            "rationale": "Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.",
+            "segment": "Interconnection & Other",
+            "sourceId": "S_MODEL_ASSUMPTIONS"
+          }
+        ],
+        "valuePerShare": 136.869349
+      }
+    },
+    "scenarioOutputs": {
+      "Base": {
+        "dcfPerShare": 118.88305,
+        "lboEntryPrice": 200.721,
+        "lboIrr": 0.023141,
+        "lboMoic": 1.121184,
+        "navPerShare": 107.300486
+      },
+      "Downside": {
+        "dcfPerShare": 81.963761,
+        "lboEntryPrice": 183.267,
+        "lboIrr": -0.074933,
+        "lboMoic": 0.677433,
+        "navPerShare": 81.660472
+      },
+      "Upside": {
+        "dcfPerShare": 164.917694,
+        "lboEntryPrice": 218.175,
+        "lboIrr": 0.089614,
+        "lboMoic": 1.535899,
+        "navPerShare": 136.869349
+      }
+    },
+    "sensitivities": {
+      "dcf": {
+        "xDiscountRates": [
+          0.07,
+          0.075,
+          0.08,
+          0.085,
+          0.09
+        ],
+        "yTerminalGrowths": [
+          0.0125,
+          0.0175,
+          0.02,
+          0.0225,
+          0.0275
+        ],
+        "zValuePerShare": [
+          [
+            127.340773,
+            117.054649,
+            108.294066,
+            100.743359,
+            94.168323
+          ],
+          [
+            137.170712,
+            125.159244,
+            115.071016,
+            106.478608,
+            99.072514
+          ],
+          [
+            142.822926,
+            129.764128,
+            118.88305,
+            109.677113,
+            101.787334
+          ],
+          [
+            149.070111,
+            134.807572,
+            123.026565,
+            113.131498,
+            104.703251
+          ],
+          [
+            163.769368,
+            146.487127,
+            132.497457,
+            120.941412,
+            111.234907
+          ]
+        ]
+      },
+      "lbo": {
+        "xEntryPrices": [
+          157.086,
+          174.54,
+          191.994,
+          209.448,
+          226.902
+        ],
+        "yExitMultiples": [
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0
+        ],
+        "zIrr": [
+          [
+            0.082834,
+            0.039204,
+            -0.004921,
+            -0.047817,
+            -0.089353
+          ],
+          [
+            0.103821,
+            0.061888,
+            0.019938,
+            -0.020391,
+            -0.058937
+          ],
+          [
+            0.123324,
+            0.082784,
+            0.042586,
+            0.004269,
+            -0.032009
+          ],
+          [
+            0.141559,
+            0.102182,
+            0.063422,
+            0.02672,
+            -0.007783
+          ],
+          [
+            0.158699,
+            0.120303,
+            0.082742,
+            0.047364,
+            0.014286
+          ]
+        ]
+      },
+      "nav": {
+        "xCapRates": [
+          0.051675,
+          0.054175,
+          0.056675,
+          0.059175,
+          0.061675,
+          0.064175,
+          0.066675
+        ],
+        "yNoiFactors": [
+          0.9,
+          0.95,
+          1.0,
+          1.05,
+          1.1
+        ],
+        "zValuePerShare": [
+          [
+            107.166845,
+            100.03011,
+            93.522993,
+            87.565697,
+            82.091359,
+            77.043538,
+            72.374256
+          ],
+          [
+            115.758682,
+            108.225461,
+            101.356838,
+            95.068581,
+            89.290113,
+            83.961858,
+            79.033171
+          ],
+          [
+            124.350518,
+            116.420812,
+            109.190683,
+            102.571465,
+            96.488867,
+            90.880177,
+            85.692086
+          ],
+          [
+            132.942355,
+            124.616163,
+            117.024528,
+            110.074349,
+            103.687621,
+            97.798497,
+            92.351001
+          ],
+          [
+            141.534192,
+            132.811515,
+            124.858373,
+            117.577233,
+            110.886376,
+            104.716816,
+            99.009916
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+segment,noi_allocation_pct,cap_rate_downside,cap_rate_base,cap_rate_upside,source_id,rationale
+Americas Data Centers,58.0,6.25,5.75,5.25,S_MODEL_ASSUMPTIONS,Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.
+EMEA Data Centers,24.0,6.50,6.00,5.50,S_MODEL_ASSUMPTIONS,Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.
+APAC Data Centers,11.0,6.75,6.25,5.75,S_MODEL_ASSUMPTIONS,Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.
+Interconnection & Other,7.0,7.00,6.50,6.00,S_MODEL_ASSUMPTIONS,Allocated FY2025 cash NOI proxy; cap rates are model assumptions for educational NAV sensitivity.

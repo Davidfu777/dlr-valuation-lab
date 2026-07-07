@@ -1,0 +1,2 @@
+ticker,valuation_date,share_price,market_cap,shares_outstanding,beta,source_id,notes
+DLR,2026-07-07,174.54,61656.953,353.25,,S_MANUAL_MARKET_QUOTE,Manual fallback seed from market quote lookup; configure FMP_API_KEY for automated weekly quote refresh.

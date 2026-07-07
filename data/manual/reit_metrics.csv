@@ -1,0 +1,18 @@
+metric_id,period,value,unit,source_id,source_detail,metric_type
+revenue,FY2025,6112.692,USD_m,S_DLR_Q4_2025_RESULTS,Consolidated Statements of Operations total operating revenues,reported
+noi,FY2025,3242.181,USD_m,S_DLR_Q4_2025_RESULTS,Non-GAAP reconciliation net operating income,reported_non_gaap
+cash_noi,FY2025,3136.741,USD_m,S_DLR_Q4_2025_RESULTS,Non-GAAP reconciliation cash net operating income,reported_non_gaap
+ffo,FY2025,2399.032,USD_m,S_DLR_Q4_2025_RESULTS,Non-GAAP reconciliation funds from operations,reported_non_gaap
+core_ffo,FY2025,2557.849,USD_m,S_DLR_Q4_2025_RESULTS,Non-GAAP reconciliation core funds from operations,reported_non_gaap
+affo,FY2025,2268.164,USD_m,S_DLR_Q4_2025_RESULTS,Non-GAAP reconciliation adjusted funds from operations,reported_non_gaap
+core_ffo_per_share,FY2025,7.39,USD_per_share,S_DLR_Q4_2025_RESULTS,Non-GAAP reconciliation core FFO per share diluted,reported_non_gaap
+affo_per_share,FY2025,6.55,USD_per_share,S_DLR_Q4_2025_RESULTS,Non-GAAP reconciliation AFFO per share diluted,reported_non_gaap
+debt_outstanding,FY2025,18400,USD_m,S_DLR_Q4_2025_RESULTS,Balance sheet debt outstanding approximately 18.4 billion,reported
+net_debt_adjusted_ebitda,FY2025,4.9,x,S_DLR_Q4_2025_RESULTS,Net debt-to-Adjusted EBITDA ratio,reported_non_gaap
+revenue_midpoint,FY2026E,6650,USD_m,S_DLR_Q4_2025_RESULTS,2026 outlook revenue midpoint from 6.6 to 6.7 billion,management_outlook
+adjusted_ebitda_midpoint,FY2026E,3650,USD_m,S_DLR_Q4_2025_RESULTS,2026 outlook adjusted EBITDA midpoint from 3.6 to 3.7 billion,management_outlook
+core_ffo_per_share_midpoint,FY2026E,7.95,USD_per_share,S_DLR_Q4_2025_RESULTS,2026 outlook core FFO per share midpoint from 7.90 to 8.00,management_outlook
+same_capital_cash_noi_growth_midpoint,FY2026E,4.5,percent,S_DLR_Q4_2025_RESULTS,2026 outlook same-capital cash NOI growth midpoint from 4.0 to 5.0 percent,management_outlook
+recurring_capex_midpoint,FY2026E,412.5,USD_m,S_DLR_Q4_2025_RESULTS,2026 outlook recurring capital expenditure midpoint from 400 to 425 million,management_outlook
+development_capex_midpoint,FY2026E,3500,USD_m,S_DLR_Q4_2025_RESULTS,2026 outlook development capital expenditures midpoint from 3.0 to 4.0 billion,management_outlook
+new_long_term_debt_interest_rate_midpoint,FY2026E,4.25,percent,S_DLR_Q4_2025_RESULTS,2026 outlook long-term debt issuance interest rate midpoint from 4.0 to 4.5 percent,management_outlook

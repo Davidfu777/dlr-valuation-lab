@@ -1,0 +1,8 @@
+source_id,name,url,source_type,published_date,accessed_date,notes
+S_SEC_SUBMISSIONS,SEC DLR submissions,https://data.sec.gov/submissions/CIK0001297996.json,official_api,,2026-07-07,Company metadata and filing list.
+S_SEC_COMPANYFACTS,SEC DLR company facts,https://data.sec.gov/api/xbrl/companyfacts/CIK0001297996.json,official_api,,2026-07-07,Standardized XBRL facts where tags are reliable.
+S_DLR_Q4_2025_RESULTS,Digital Realty reports fourth quarter 2025 results,https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-fourth-quarter-2025-results,company_ir,2026-02-12,2026-07-07,Source for FY2025 revenue NOI Cash NOI FFO Core FFO AFFO debt leverage and 2026 outlook metrics.
+S_TREASURY_XML,U.S. Treasury daily yield curve XML,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026,official_api,,2026-07-07,Weekly risk-free rate input.
+S_FMP_MARKET,Financial Modeling Prep market data,https://financialmodelingprep.com/developer/docs,market_data_api,,2026-07-07,Primary weekly quote source when FMP_API_KEY is configured.
+S_MANUAL_MARKET_QUOTE,Manual DLR market quote fallback,data/manual/market_quote.csv,manual_input,2026-07-07,2026-07-07,Local fallback when no market data key is configured.
+S_MODEL_ASSUMPTIONS,Model assumptions,data/manual/assumptions.csv,model_assumption,,2026-07-07,Scenario and cap-rate assumptions selected for educational portfolio modeling.
