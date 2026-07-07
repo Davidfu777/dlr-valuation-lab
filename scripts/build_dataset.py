@@ -26,7 +26,7 @@ TREASURY_URL_TEMPLATE = (
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
     "pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value={year}"
 )
-FMP_QUOTE_URL = "https://financialmodelingprep.com/api/v3/quote/{ticker}?apikey={api_key}"
+FMP_QUOTE_URL = "https://financialmodelingprep.com/stable/profile?symbol={ticker}&apikey={api_key}"
 
 SEC_HEADERS = {
     "User-Agent": "dlr-valuation-lab davidfu@example.com",
@@ -312,7 +312,8 @@ def fetch_market_quote(warnings: list[str]) -> dict[str, Any]:
                     "stale": False,
                 }
         except Exception as exc:
-            warnings.append(f"FMP market quote failed; using manual fallback: {exc}")
+            error_name = exc.__class__.__name__
+            warnings.append(f"FMP market quote failed ({error_name}); using manual market quote fallback")
     else:
         warnings.append("FMP_API_KEY not configured; using manual market quote fallback")
 

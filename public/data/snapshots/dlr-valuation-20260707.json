@@ -342,45 +342,42 @@
     "tradingMetrics": {
       "affo": 2268.164,
       "affoPayoutRatio": 0.745038,
-      "affoYield": 0.037527,
-      "enterpriseValue": 78431.458,
-      "evEbitda": 21.488071,
-      "marketCap": 61656.953,
+      "affoYield": 0.037399,
+      "enterpriseValue": 79416.08498,
+      "evEbitda": 21.757832,
+      "marketCap": 62641.57998,
       "netDebtEbitda": 4.595755,
-      "pAffo": 26.647328,
-      "pCoreFfo": 23.618403
+      "pAffo": 26.738931,
+      "pCoreFfo": 23.699594
     }
   },
   "market": {
-    "beta": null,
+    "beta": 1.053,
     "cash": 1625.495,
     "dividendPerShare": 4.88,
-    "dividendYield": 0.027959,
-    "enterpriseValue": 78431.458,
-    "marketCap": 61656.953,
+    "dividendYield": 0.027863,
+    "enterpriseValue": 79416.08498,
+    "marketCap": 62641.57998,
     "netDebt": 16774.505,
-    "notes": "Manual fallback seed from market quote lookup; configure FMP_API_KEY for automated weekly quote refresh.",
-    "sharePrice": 174.54,
-    "sharesOutstanding": 353.25,
-    "sourceId": "S_MANUAL_MARKET_QUOTE",
-    "stale": true,
+    "sharePrice": 175.14,
+    "sharesOutstanding": 357.665753,
+    "sourceId": "S_FMP_MARKET",
+    "stale": false,
     "ticker": "DLR",
     "valuationDate": "2026-07-07"
   },
   "metadata": {
-    "buildTimestamp": "2026-07-07T13:50:23.825078+00:00",
+    "buildTimestamp": "2026-07-07T17:52:55.638848+00:00",
     "disclaimer": "Educational valuation analysis only. Not investment advice.",
     "project": "DLR Valuation Lab",
     "sourceFreshness": {
       "financialPeriod": "FY2025",
-      "marketSource": "S_MANUAL_MARKET_QUOTE",
-      "marketStale": true,
+      "marketSource": "S_FMP_MARKET",
+      "marketStale": false,
       "treasuryCurveDate": "2026-07-06"
     },
     "valuationDate": "2026-07-07",
-    "warnings": [
-      "FMP_API_KEY not configured; using manual market quote fallback"
-    ]
+    "warnings": []
   },
   "rates": {
     "curveDate": "2026-07-06",
@@ -406,77 +403,77 @@
   "simulation": {
     "bins": [
       {
-        "count": 4,
+        "count": 5,
         "from": 80.0,
         "to": 85.0
       },
       {
-        "count": 25,
+        "count": 24,
         "from": 85.0,
         "to": 90.0
       },
       {
-        "count": 84,
+        "count": 103,
         "from": 90.0,
         "to": 95.0
       },
       {
-        "count": 275,
+        "count": 290,
         "from": 95.0,
         "to": 100.0
       },
       {
-        "count": 409,
+        "count": 427,
         "from": 100.0,
         "to": 105.0
       },
       {
-        "count": 603,
+        "count": 630,
         "from": 105.0,
         "to": 110.0
       },
       {
-        "count": 676,
+        "count": 677,
         "from": 110.0,
         "to": 115.0
       },
       {
-        "count": 620,
+        "count": 601,
         "from": 115.0,
         "to": 120.0
       },
       {
-        "count": 493,
+        "count": 483,
         "from": 120.0,
         "to": 125.0
       },
       {
-        "count": 336,
+        "count": 321,
         "from": 125.0,
         "to": 130.0
       },
       {
-        "count": 218,
+        "count": 201,
         "from": 130.0,
         "to": 135.0
       },
       {
-        "count": 130,
+        "count": 124,
         "from": 135.0,
         "to": 140.0
       },
       {
-        "count": 69,
+        "count": 62,
         "from": 140.0,
         "to": 145.0
       },
       {
-        "count": 33,
+        "count": 28,
         "from": 145.0,
         "to": 150.0
       },
       {
-        "count": 7,
+        "count": 6,
         "from": 150.0,
         "to": 155.0
       },
@@ -491,22 +488,22 @@
         "to": 165.0
       },
       {
-        "count": 1,
+        "count": 2,
         "from": 165.0,
         "to": 170.0
       },
       {
-        "count": 3,
+        "count": 2,
         "from": 170.0,
         "to": 175.0
       },
       {
-        "count": 1,
+        "count": 2,
         "from": 175.0,
         "to": 180.0
       },
       {
-        "count": 1,
+        "count": 0,
         "from": 180.0,
         "to": 185.0
       },
@@ -528,18 +525,18 @@
     ],
     "downsideProbabilities": {
       "belowCurrent": 0.999,
-      "down10": 0.996,
-      "down20": 0.96575,
-      "down30": 0.73175
+      "down10": 0.99625,
+      "down20": 0.97225,
+      "down30": 0.7595
     },
     "iterations": 4000,
-    "mean": 115.432355,
+    "mean": 114.831796,
     "percentiles": {
-      "median": 114.442285,
-      "p25": 107.01993,
-      "p5": 96.966766,
-      "p75": 122.781146,
-      "p95": 137.02472
+      "median": 113.839572,
+      "p25": 106.408288,
+      "p5": 96.430835,
+      "p75": 122.147376,
+      "p95": 136.314439
     },
     "seed": 20260707,
     "tornado": [
@@ -736,10 +733,10 @@
     },
     "footballField": [
       {
-        "high": 136.869349,
-        "low": 81.660472,
+        "high": 135.179555,
+        "low": 80.652289,
         "method": "NAV / SOTP",
-        "mid": 107.300486,
+        "mid": 105.975751,
         "sourceId": "S_MODEL_ASSUMPTIONS"
       },
       {
@@ -757,157 +754,157 @@
         "sourceId": "S_MODEL_ASSUMPTIONS"
       },
       {
-        "high": 167.092996,
-        "low": 145.815588,
+        "high": 165.03006,
+        "low": 144.015344,
         "method": "LBO support",
-        "mid": 156.454292,
+        "mid": 154.522702,
         "sourceId": "S_MODEL_ASSUMPTIONS"
       }
     ],
     "lbo": {
       "Base": {
-        "endingDebt": 51714.341391,
-        "entryEnterpriseValue": 87679.19825,
-        "entryEquityPurchase": 70904.69325,
-        "entryPrice": 200.721,
+        "endingDebt": 52546.621091,
+        "entryEnterpriseValue": 88812.321977,
+        "entryEquityPurchase": 72037.816977,
+        "entryPrice": 201.411,
         "exitEnterpriseValue": 91036.155328,
-        "exitEquityValue": 39321.813936,
-        "irr": 0.023141,
-        "moic": 1.121184,
-        "openingDebt": 52607.51895,
-        "sponsorEquity": 35071.6793,
+        "exitEquityValue": 38489.534237,
+        "irr": 0.01616,
+        "moic": 1.083451,
+        "openingDebt": 53287.393186,
+        "sponsorEquity": 35524.928791,
         "yearly": [
           {
             "debtPaydown": 0.0,
             "ebitda": 3777.75,
-            "endingDebt": 52607.51895,
-            "interest": 3287.969934,
+            "endingDebt": 53287.393186,
+            "interest": 3330.462074,
             "year": 1
           },
           {
-            "debtPaydown": 14.002753,
+            "debtPaydown": 0.0,
             "ebitda": 3909.97125,
-            "endingDebt": 52593.516197,
-            "interest": 3287.969934,
+            "endingDebt": 53287.393186,
+            "interest": 3330.462074,
             "year": 2
           },
           {
-            "debtPaydown": 144.884469,
+            "debtPaydown": 101.517157,
             "ebitda": 4046.820244,
-            "endingDebt": 52448.631728,
-            "interest": 3287.094762,
+            "endingDebt": 53185.876029,
+            "interest": 3330.462074,
             "year": 3
           },
           {
-            "debtPaydown": 288.496522,
+            "debtPaydown": 242.418753,
             "ebitda": 4188.458952,
-            "endingDebt": 52160.135206,
-            "interest": 3278.039483,
+            "endingDebt": 52943.457276,
+            "interest": 3324.117252,
             "year": 4
           },
           {
-            "debtPaydown": 445.793814,
+            "debtPaydown": 396.836185,
             "ebitda": 4335.055016,
-            "endingDebt": 51714.341391,
-            "interest": 3260.00845,
+            "endingDebt": 52546.621091,
+            "interest": 3308.96608,
             "year": 5
           }
         ]
       },
       "Downside": {
-        "endingDebt": 44381.102654,
-        "entryEnterpriseValue": 81513.57275,
-        "entryEquityPurchase": 64739.06775,
-        "entryPrice": 183.267,
+        "endingDebt": 45169.909916,
+        "entryEnterpriseValue": 82548.163979,
+        "entryEquityPurchase": 65773.658979,
+        "entryPrice": 183.897,
         "exitEnterpriseValue": 69230.090867,
-        "exitEquityValue": 24848.988214,
-        "irr": -0.074933,
-        "moic": 0.677433,
-        "openingDebt": 44832.465013,
-        "sponsorEquity": 36681.107738,
+        "exitEquityValue": 24060.180952,
+        "irr": -0.083197,
+        "moic": 0.647708,
+        "openingDebt": 45401.490188,
+        "sponsorEquity": 37146.673791,
         "yearly": [
           {
-            "debtPaydown": 46.146112,
+            "debtPaydown": 7.736912,
             "ebitda": 3668.25,
-            "endingDebt": 44786.318901,
-            "interest": 3026.191388,
+            "endingDebt": 45393.753276,
+            "interest": 3064.600588,
             "year": 1
           },
           {
-            "debtPaydown": 66.685162,
+            "debtPaydown": 25.683341,
             "ebitda": 3686.59125,
-            "endingDebt": 44719.633739,
-            "interest": 3023.076526,
+            "endingDebt": 45368.069935,
+            "interest": 3064.078346,
             "year": 2
           },
           {
-            "debtPaydown": 88.697719,
+            "debtPaydown": 44.928275,
             "ebitda": 3705.024206,
-            "endingDebt": 44630.936021,
-            "interest": 3018.575277,
+            "endingDebt": 45323.141659,
+            "interest": 3062.344721,
             "year": 3
           },
           {
-            "debtPaydown": 112.28368,
+            "debtPaydown": 65.559799,
             "ebitda": 3723.549327,
-            "endingDebt": 44518.652341,
-            "interest": 3012.588181,
+            "endingDebt": 45257.581861,
+            "interest": 3059.312062,
             "year": 4
           },
           {
-            "debtPaydown": 137.549687,
+            "debtPaydown": 87.671945,
             "ebitda": 3742.167074,
-            "endingDebt": 44381.102654,
-            "interest": 3005.009033,
+            "endingDebt": 45169.909916,
+            "interest": 3054.886776,
             "year": 5
           }
         ]
       },
       "Upside": {
-        "endingDebt": 47482.772695,
-        "entryEnterpriseValue": 93844.82375,
-        "entryEquityPurchase": 77070.31875,
-        "entryPrice": 218.175,
+        "endingDebt": 48378.66143,
+        "entryEnterpriseValue": 95076.479975,
+        "entryEquityPurchase": 78301.974975,
+        "entryPrice": 218.925,
         "exitEnterpriseValue": 112344.03724,
-        "exitEquityValue": 64861.264545,
-        "irr": 0.089614,
-        "moic": 1.535899,
-        "openingDebt": 51614.653063,
-        "sponsorEquity": 42230.170687,
+        "exitEquityValue": 63965.37581,
+        "irr": 0.083757,
+        "moic": 1.495062,
+        "openingDebt": 52292.063986,
+        "sponsorEquity": 42784.415989,
         "yearly": [
           {
-            "debtPaydown": 295.207449,
+            "debtPaydown": 256.256321,
             "ebitda": 3869.0,
-            "endingDebt": 51319.445614,
-            "interest": 2967.842551,
+            "endingDebt": 52035.807665,
+            "interest": 3006.793679,
             "year": 1
           },
           {
-            "debtPaydown": 532.714877,
+            "debtPaydown": 491.524059,
             "ebitda": 4101.14,
-            "endingDebt": 50786.730736,
-            "interest": 2950.868123,
+            "endingDebt": 51544.283606,
+            "interest": 2992.058941,
             "year": 2
           },
           {
-            "debtPaydown": 797.110963,
+            "debtPaydown": 753.551673,
             "ebitda": 4347.2084,
-            "endingDebt": 49989.619774,
-            "interest": 2920.237017,
+            "endingDebt": 50790.731934,
+            "interest": 2963.796307,
             "year": 3
           },
           {
-            "debtPaydown": 1090.735722,
+            "debtPaydown": 1044.671773,
             "ebitda": 4608.040904,
-            "endingDebt": 48898.884052,
-            "interest": 2874.403137,
+            "endingDebt": 49746.060161,
+            "interest": 2920.467086,
             "year": 4
           },
           {
-            "debtPaydown": 1416.111357,
+            "debtPaydown": 1367.398731,
             "ebitda": 4884.523358,
-            "endingDebt": 47482.772695,
-            "interest": 2811.685833,
+            "endingDebt": 48378.66143,
+            "interest": 2860.398459,
             "year": 5
           }
         ]
@@ -952,7 +949,7 @@
             "sourceId": "S_MODEL_ASSUMPTIONS"
           }
         ],
-        "valuePerShare": 107.300486
+        "valuePerShare": 105.975751
       },
       "Downside": {
         "equityValue": 28846.561709,
@@ -992,7 +989,7 @@
             "sourceId": "S_MODEL_ASSUMPTIONS"
           }
         ],
-        "valuePerShare": 81.660472
+        "valuePerShare": 80.652289
       },
       "Upside": {
         "equityValue": 48349.097463,
@@ -1032,30 +1029,30 @@
             "sourceId": "S_MODEL_ASSUMPTIONS"
           }
         ],
-        "valuePerShare": 136.869349
+        "valuePerShare": 135.179555
       }
     },
     "scenarioOutputs": {
       "Base": {
         "dcfPerShare": 118.88305,
-        "lboEntryPrice": 200.721,
-        "lboIrr": 0.023141,
-        "lboMoic": 1.121184,
-        "navPerShare": 107.300486
+        "lboEntryPrice": 201.411,
+        "lboIrr": 0.01616,
+        "lboMoic": 1.083451,
+        "navPerShare": 105.975751
       },
       "Downside": {
         "dcfPerShare": 81.963761,
-        "lboEntryPrice": 183.267,
-        "lboIrr": -0.074933,
-        "lboMoic": 0.677433,
-        "navPerShare": 81.660472
+        "lboEntryPrice": 183.897,
+        "lboIrr": -0.083197,
+        "lboMoic": 0.647708,
+        "navPerShare": 80.652289
       },
       "Upside": {
         "dcfPerShare": 164.917694,
-        "lboEntryPrice": 218.175,
-        "lboIrr": 0.089614,
-        "lboMoic": 1.535899,
-        "navPerShare": 136.869349
+        "lboEntryPrice": 218.925,
+        "lboIrr": 0.083757,
+        "lboMoic": 1.495062,
+        "navPerShare": 135.179555
       }
     },
     "sensitivities": {
@@ -1114,11 +1111,11 @@
       },
       "lbo": {
         "xEntryPrices": [
-          157.086,
-          174.54,
-          191.994,
-          209.448,
-          226.902
+          157.626,
+          175.14,
+          192.654,
+          210.168,
+          227.682
         ],
         "yExitMultiples": [
           19.0,
@@ -1129,39 +1126,39 @@
         ],
         "zIrr": [
           [
-            0.082834,
-            0.039204,
-            -0.004921,
-            -0.047817,
-            -0.089353
+            0.076554,
+            0.03221,
+            -0.012517,
+            -0.055912,
+            -0.097934
           ],
           [
-            0.103821,
-            0.061888,
-            0.019938,
-            -0.020391,
-            -0.058937
+            0.097761,
+            0.055205,
+            0.012761,
+            -0.027944,
+            -0.066823
           ],
           [
-            0.123324,
-            0.082784,
-            0.042586,
-            0.004269,
-            -0.032009
+            0.117446,
+            0.076355,
+            0.035741,
+            -0.002868,
+            -0.039381
           ],
           [
-            0.141559,
-            0.102182,
-            0.063422,
-            0.02672,
-            -0.007783
+            0.135834,
+            0.095962,
+            0.056845,
+            0.019914,
+            -0.014758
           ],
           [
-            0.158699,
-            0.120303,
-            0.082742,
-            0.047364,
-            0.014286
+            0.153104,
+            0.114259,
+            0.076388,
+            0.040825,
+            0.007625
           ]
         ]
       },
@@ -1184,49 +1181,49 @@
         ],
         "zValuePerShare": [
           [
-            107.166845,
-            100.03011,
-            93.522993,
-            87.565697,
-            82.091359,
-            77.043538,
-            72.374256
+            105.84376,
+            98.795135,
+            92.368356,
+            86.484608,
+            81.077857,
+            76.092356,
+            71.480721
           ],
           [
-            115.758682,
-            108.225461,
-            101.356838,
-            95.068581,
-            89.290113,
-            83.961858,
-            79.033171
+            114.329521,
+            106.889306,
+            100.105483,
+            93.894861,
+            88.187735,
+            82.925262,
+            78.057425
           ],
           [
-            124.350518,
-            116.420812,
-            109.190683,
-            102.571465,
-            96.488867,
-            90.880177,
-            85.692086
+            122.815283,
+            114.983477,
+            107.842611,
+            101.305114,
+            95.297613,
+            89.758167,
+            84.634129
           ],
           [
-            132.942355,
-            124.616163,
-            117.024528,
-            110.074349,
-            103.687621,
-            97.798497,
-            92.351001
+            131.301044,
+            123.077648,
+            115.579739,
+            108.715367,
+            102.407491,
+            96.591073,
+            91.210832
           ],
           [
-            141.534192,
-            132.811515,
-            124.858373,
-            117.577233,
-            110.886376,
-            104.716816,
-            99.009916
+            139.786806,
+            131.171819,
+            123.316867,
+            116.12562,
+            109.517369,
+            103.423979,
+            97.787536
           ]
         ]
       }
